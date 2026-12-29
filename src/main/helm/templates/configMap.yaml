@@ -1,0 +1,8 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: spring-review-config
+data:
+  DATABASE_HOST: 'mysql-review.default.svc.cluster.local'
+  DATABASE_USER: 'user'
+  DATABASE_PASSWORD: 'aptx4869'
